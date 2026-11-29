@@ -3,28 +3,28 @@
 class Board < Formula
   desc "Fast, validated view of a git tree"
   homepage "https://github.com/crumbkit/board"
-  version "0.1.7"
+  version "0.1.8"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.1.7/board-0.1.7-aarch64-apple-darwin.tar.gz"
-      sha256 "1414b0d56d51b3e0945cf3bf0a870cd2a01af02f8e7206b374730e47eebe5f57"
+      url "https://github.com/crumbkit/board/releases/download/v0.1.8/board-0.1.8-aarch64-apple-darwin.tar.gz"
+      sha256 "8a53d79ca6e45b153b728a8a6accd18aa91f58e1bf89bf8934004191c59046cd"
     end
     on_intel do
-      url "https://github.com/crumbkit/board/releases/download/v0.1.7/board-0.1.7-x86_64-apple-darwin.tar.gz"
-      sha256 "6a31a76e407a6a92475deefc89c4c47d677f76cea9f53e582a674442186319d5"
+      url "https://github.com/crumbkit/board/releases/download/v0.1.8/board-0.1.8-x86_64-apple-darwin.tar.gz"
+      sha256 "fc74c328b165f2ec93378fa692e171c0857e02fc2887697bc7c96cd90914f092"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.1.7/board-0.1.7-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "814d5cd746cffea7900c1f4c7f611d3e55f8b79ed82aa2514791ed1d24d37477"
+      url "https://github.com/crumbkit/board/releases/download/v0.1.8/board-0.1.8-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "25c533d04985d8a4e0dca5646f616a02aa343b09222d4030bb76f8be3714e6d1"
     end
     on_intel do
-      url "https://github.com/crumbkit/board/releases/download/v0.1.7/board-0.1.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f4016d109350d17218fd09db00b85a2e6594269ba5dfa912062a8cbf72bc9f31"
+      url "https://github.com/crumbkit/board/releases/download/v0.1.8/board-0.1.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fa3433da795668269b0619fa862af083ade21504f7492d011208e6db593e724a"
     end
   end
 
