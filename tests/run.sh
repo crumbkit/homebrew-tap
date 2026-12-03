@@ -36,10 +36,17 @@ refuse() {
 expect tests/fixtures/demo.rb \
   scripts/formula demo crumbkit/demo-repo 1.2.3 "Does a demo thing" tests/fixtures/SHA256SUMS
 
-# A release with all four targets gets an on_intel block under on_macos, and
-# scripts/extras/board.desc stands in for crumbkit/board's empty description.
+# A release with all four targets gets an on_intel block under on_macos,
+# scripts/extras/board.desc stands in for crumbkit/board's empty description,
+# and scripts/extras/board.deps gives board a depends_on "gitleaks" line.
 expect tests/fixtures/board.rb \
   scripts/formula board crumbkit/board 0.1.1 "" tests/fixtures/board.SHA256SUMS
+
+# A binary with no scripts/extras/<bin>.deps file gets no depends_on line.
+if scripts/formula demo crumbkit/demo-repo 1.2.3 "x" tests/fixtures/SHA256SUMS | grep -q depends_on; then
+  echo "FAIL: demo, which has no deps file, got a depends_on line" >&2
+  fail=1
+fi
 
 refuse "a binary with no archives produced a formula" \
   scripts/formula other crumbkit/demo-repo 1.2.3 "x" tests/fixtures/SHA256SUMS

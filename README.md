@@ -12,6 +12,8 @@ brew tap crumbkit/tap
 brew install board deadband mxv starmap flightdeck jumpgate
 ```
 
+Installing or upgrading `board` also installs `gitleaks`.
+
 Homebrew's own formulas have no `board`, so outside the tap write the full
 name: `brew install crumbkit/tap/board`.
 
@@ -52,7 +54,10 @@ publishes a notarised dmg yet, so the tap has no casks.
 `scripts/formula` writes one formula and `scripts/cask` one cask.
 `scripts/extras/<name>.rb` adds blocks such as `service` or `caveats`, and
 `scripts/extras/<name>.desc` replaces a repository's description when it is
-empty or does not suit Homebrew. `tests/run.sh` checks the generator.
+empty or does not suit Homebrew. `scripts/extras/<name>.deps` lists, one per
+line, the Homebrew formulas a formula depends on; `board` depends on
+`gitleaks`, which it runs before every write. `tests/run.sh` checks the
+generator.
 
 ## License
 

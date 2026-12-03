@@ -1,0 +1,2 @@
+# Board refuses writes without gitleaks at Homebrew's path.
+gitleaks
