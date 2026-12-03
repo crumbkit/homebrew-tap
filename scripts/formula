@@ -10,7 +10,9 @@
 # first <arch>-unknown-linux-* archive for each architecture. A binary with
 # no macOS or Linux archive is refused. When scripts/extras/<bin>.rb exists,
 # its text goes into the formula after `install`, for blocks such as
-# `service`.
+# `service`. When scripts/extras/<bin>.deps exists, each of its lines names a
+# Homebrew formula that the formula gets a `depends_on` line for; blank lines
+# and lines starting with # are skipped.
 #
 # The description is the repository's. When scripts/extras/<name>.desc
 # exists, its first line replaces it. An empty description is refused,
@@ -92,6 +94,15 @@ class $class < Formula
   version "$version"
   license any_of: ["MIT", "Apache-2.0"]
 EOF
+
+# Homebrew's style check wants depends_on after license and before on_macos.
+if [ -f "$here/extras/$bin.deps" ]; then
+  deps=$(sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//' "$here/extras/$bin.deps" | grep -v -e '^$' -e '^#' || true)
+  if [ -n "$deps" ]; then
+    echo
+    printf '%s\n' "$deps" | while IFS= read -r dep; do printf '  depends_on "%s"\n' "$dep"; done
+  fi
+fi
 
 if [ -n "$mac_arm$mac_intel" ]; then
   printf '\n  on_macos do\n'

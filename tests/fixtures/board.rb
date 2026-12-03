@@ -6,6 +6,8 @@ class Board < Formula
   version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
+  depends_on "gitleaks"
+
   on_macos do
     on_arm do
       url "https://github.com/crumbkit/board/releases/download/v0.1.1/board-0.1.1-aarch64-apple-darwin.tar.gz"
