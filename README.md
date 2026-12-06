@@ -9,7 +9,7 @@ brew tap crumbkit/tap
 ```
 
 ```bash
-brew install board deadband mxv starmap flightdeck jumpgate
+brew install board deadband mxv starmap flightdeck jumpgate compliance-site
 ```
 
 Installing or upgrading `board` also installs `gitleaks`.
@@ -20,6 +20,7 @@ name: `brew install crumbkit/tap/board`.
 | Formula | Repository |
 | --- | --- |
 | `board` | [crumbkit/board](https://github.com/crumbkit/board) |
+| `compliance-site` | [crumbkit/compliance-site](https://github.com/crumbkit/compliance-site) |
 | `deadband` | [crumbkit/deadband](https://github.com/crumbkit/deadband) |
 | `flightdeck` | [crumbkit/flightdeck](https://github.com/crumbkit/flightdeck) |
 | `jumpgate` | [crumbkit/jumpgate](https://github.com/crumbkit/jumpgate) |
