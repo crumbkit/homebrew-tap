@@ -3,24 +3,24 @@
 class ComplianceSite < Formula
   desc "Builds a static compliance page from Board rules reports"
   homepage "https://github.com/crumbkit/compliance-site"
-  version "0.2.0"
+  version "0.2.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.0/compliance-site-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b364b204e20e1eb67dde5af62f04514926f71ae340dc8a61bdde56212d07949b"
+      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.1/compliance-site-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a5e297a0ef4b9fddbeff22e15d5b1658dfabffa6b3de8bc1a89e757923153e44"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.0/compliance-site-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c427567d5f8909262cb66045d320ee6056e80fb2dddbf8c4a538a188bab7480f"
+      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.1/compliance-site-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b6c6c94668645816eb731bf66e1b4d2d9d975ec485fab58367ce5e72da863064"
     end
     on_intel do
-      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.0/compliance-site-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5601adc39066a983d163fd3cbed8c97229d3024e84cbf034d5559ee4c2e3faf4"
+      url "https://github.com/crumbkit/compliance-site/releases/download/v0.2.1/compliance-site-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f1ae5c6f731006ee2073c8e75ce416fc4196ecb48b94db5ed04e82bbea3cb9bd"
     end
   end
 
