@@ -3,30 +3,30 @@
 class Board < Formula
   desc "Fast, validated view of a git tree"
   homepage "https://github.com/crumbkit/board"
-  version "0.2.0"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "gitleaks"
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.2.0/board-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "59b0da8ae9e69af0c4c4aaaa902df643b59b574b5dc1462c3439b1567219c52b"
+      url "https://github.com/crumbkit/board/releases/download/v0.3.0/board-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "16c2053ff7515424a63dbb6c8c0cdeb82cd8f170fd5c96ea5f1221a6faf74a3d"
     end
     on_intel do
-      url "https://github.com/crumbkit/board/releases/download/v0.2.0/board-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "017177fb580352e270655257f114c6cfb8e1282fb9d030bf32471252043a2981"
+      url "https://github.com/crumbkit/board/releases/download/v0.3.0/board-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a8dcb5ee5e71940e46b7f1930fd406cd34d41c8efe90fd1bb1bbf2b37e993352"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.2.0/board-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f63b63b44da18fcc3b5ab2ea30ba4f0ce2eb803e9121501a3e1919c61bb112ee"
+      url "https://github.com/crumbkit/board/releases/download/v0.3.0/board-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2e7a869ab56956c17de9a5d33c8bda2d6f80ef18e8307c8e4f4cd06d230f1e81"
     end
     on_intel do
-      url "https://github.com/crumbkit/board/releases/download/v0.2.0/board-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eb91a2381788f708048c216eb0e5f32321fc29700e1318c77c10a0e217e42f0c"
+      url "https://github.com/crumbkit/board/releases/download/v0.3.0/board-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "882aaea7f7127aa8569b84f0a252b83ce252292a67fd725648a5a2de5c8760d4"
     end
   end
 
