@@ -12,7 +12,9 @@
 # its text goes into the formula after `install`, for blocks such as
 # `service`. When scripts/extras/<bin>.deps exists, each of its lines names a
 # Homebrew formula that the formula gets a `depends_on` line for; blank lines
-# and lines starting with # are skipped.
+# and lines starting with # are skipped. When scripts/extras/<bin>.bins
+# exists, each of its lines names another binary that the archive holds at its
+# root, and the formula installs it beside <bin>, with the same skipping.
 #
 # The description is the repository's. When scripts/extras/<name>.desc
 # exists, its first line replaces it. An empty description is refused,
@@ -81,6 +83,13 @@ if [ -z "$mac_arm$mac_intel$linux_arm$linux_intel" ]; then
   exit 1
 fi
 
+# Prints the lines of scripts/extras/$1 with surrounding space trimmed,
+# skipping blank lines and lines starting with #.
+extra_lines() {
+  [ -f "$here/extras/$1" ] || return 0
+  sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//' "$here/extras/$1" | grep -v -e '^$' -e '^#' || true
+}
+
 # Formula class names are the binary name in CamelCase: board-top -> BoardTop.
 class=$(echo "$bin" | awk -F'[-_]' '{ for (i = 1; i <= NF; i++) printf "%s", toupper(substr($i, 1, 1)) substr($i, 2) }')
 desc=$(description "$bin" "$desc")
@@ -96,12 +105,10 @@ class $class < Formula
 EOF
 
 # Homebrew's style check wants depends_on after license and before on_macos.
-if [ -f "$here/extras/$bin.deps" ]; then
-  deps=$(sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//' "$here/extras/$bin.deps" | grep -v -e '^$' -e '^#' || true)
-  if [ -n "$deps" ]; then
-    echo
-    printf '%s\n' "$deps" | while IFS= read -r dep; do printf '  depends_on "%s"\n' "$dep"; done
-  fi
+deps=$(extra_lines "$bin.deps")
+if [ -n "$deps" ]; then
+  echo
+  printf '%s\n' "$deps" | while IFS= read -r dep; do printf '  depends_on "%s"\n' "$dep"; done
 fi
 
 if [ -n "$mac_arm$mac_intel" ]; then
@@ -126,10 +133,15 @@ if [ -n "$linux_arm$linux_intel" ]; then
   printf '  end\n'
 fi
 
+installs="\"$bin\""
+while IFS= read -r extra; do
+  if [ -n "$extra" ]; then installs="$installs, \"$extra\""; fi
+done <<< "$(extra_lines "$bin.bins")"
+
 cat <<EOF
 
   def install
-    bin.install "$bin"
+    bin.install $installs
   end
 EOF
 

@@ -42,6 +42,12 @@ expect tests/fixtures/demo.rb \
 expect tests/fixtures/board.rb \
   scripts/formula board crumbkit/board 0.1.1 "" tests/fixtures/board.SHA256SUMS
 
+# scripts/extras/mxv.bins makes the mxv formula install mxv-forward, which
+# the mxv archive holds beside mxv.
+expect tests/fixtures/mxv.rb \
+  scripts/formula mxv crumbkit/multiverse 0.15.0 "Multi-repository task workspaces" \
+  tests/fixtures/mxv.SHA256SUMS
+
 # A binary with no scripts/extras/<bin>.deps file gets no depends_on line.
 if scripts/formula demo crumbkit/demo-repo 1.2.3 "x" tests/fixtures/SHA256SUMS | grep -q depends_on; then
   echo "FAIL: demo, which has no deps file, got a depends_on line" >&2

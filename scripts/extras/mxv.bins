@@ -1,0 +1,3 @@
+# The mxv archive holds mxv-forward, the helper that `mxv proxy forward
+# install` runs as root on macOS. mxv finds it beside itself.
+mxv-forward
