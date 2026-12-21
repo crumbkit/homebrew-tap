@@ -57,8 +57,10 @@ publishes a notarised dmg yet, so the tap has no casks.
 `scripts/extras/<name>.desc` replaces a repository's description when it is
 empty or does not suit Homebrew. `scripts/extras/<name>.deps` lists, one per
 line, the Homebrew formulas a formula depends on; `board` depends on
-`gitleaks`, which it runs before every write. `tests/run.sh` checks the
-generator.
+`gitleaks`, which it runs before every write. `scripts/extras/<name>.bins`
+lists, one per line, other binaries that the archive holds and the formula
+installs beside the main one; `mxv` installs `mxv-forward`, the helper that
+`mxv proxy forward install` runs. `tests/run.sh` checks the generator.
 
 ## License
 
