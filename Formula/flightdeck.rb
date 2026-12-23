@@ -3,24 +3,24 @@
 class Flightdeck < Formula
   desc "Local web page for any command-line tool built on crumbkit"
   homepage "https://github.com/crumbkit/flightdeck"
-  version "0.11.0"
+  version "0.12.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/flightdeck/releases/download/v0.11.0/flightdeck-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "61d1531329a7c5cfe0b4d4e6974be14a520bf99292b3bc288da7fafed2034dea"
+      url "https://github.com/crumbkit/flightdeck/releases/download/v0.12.0/flightdeck-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a2cca7e6783120794f745d9ecae5bdb29a1c6ce3e6a871efff58bd4b1af842b4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/flightdeck/releases/download/v0.11.0/flightdeck-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1e1219d0c4729342ceaefc63c760b21de22a269f9cf38e5b779643960b7a8c7e"
+      url "https://github.com/crumbkit/flightdeck/releases/download/v0.12.0/flightdeck-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3504d30eb226f152e4e0247b4d84d35b870e712a16f1af3887210331987f1c60"
     end
     on_intel do
-      url "https://github.com/crumbkit/flightdeck/releases/download/v0.11.0/flightdeck-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f5adfdb377b28c705eb943338ea90468166ba0504f857717cf27d3ab65a279ea"
+      url "https://github.com/crumbkit/flightdeck/releases/download/v0.12.0/flightdeck-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c12900a088a192bebf7872ebb9891b501f41f5a9d36e5db2d2d226424c91058b"
     end
   end
 
