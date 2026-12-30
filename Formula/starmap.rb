@@ -3,24 +3,24 @@
 class Starmap < Formula
   desc "Declare, check and resolve the environment variables a Rust application reads"
   homepage "https://github.com/crumbkit/starmap"
-  version "0.4.12"
+  version "0.5.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/starmap/releases/download/v0.4.12/starmap-0.4.12-aarch64-apple-darwin.tar.gz"
-      sha256 "9a3ec18c19fd7b25ac249bb5d85a88cd54324386d844f3c9e2bce64d22ebf8bc"
+      url "https://github.com/crumbkit/starmap/releases/download/v0.5.0/starmap-0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "285b5a5676900e6cc360b4c7275bccc0cf98595c3606c37f5dff9fc0d12c5a25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/starmap/releases/download/v0.4.12/starmap-0.4.12-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ad283a3911034c38770c014a587bc4b7530f7b25e3e1a67a449e6fcd7fac69fd"
+      url "https://github.com/crumbkit/starmap/releases/download/v0.5.0/starmap-0.5.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f6b461c5013f56e8130778347fb6c725fb48e49d20e7385914006c3babf710c1"
     end
     on_intel do
-      url "https://github.com/crumbkit/starmap/releases/download/v0.4.12/starmap-0.4.12-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1fb4e95eec5d0823d08ff16d914233e57b3ef1aa2d7e9366175b23ae5d0bfd99"
+      url "https://github.com/crumbkit/starmap/releases/download/v0.5.0/starmap-0.5.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "eeb804ba07017b12517be4279ce775fb7e566c775a5910ff57897f7d4af3c6a3"
     end
   end
 
