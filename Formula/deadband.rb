@@ -3,24 +3,24 @@
 class Deadband < Formula
   desc "Admits heavy jobs by live CPU and memory headroom"
   homepage "https://github.com/crumbkit/deadband"
-  version "0.7.0"
+  version "0.7.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/deadband/releases/download/v0.7.0/deadband-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4c771d24a28b3a5ba7f0bccf44b9034be2f4c04731f46adaadb7f21083b48d41"
+      url "https://github.com/crumbkit/deadband/releases/download/v0.7.1/deadband-0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "42f5dd3e58b7d8753db1ca8e53c96f7c62cbddffab24c52fa3f9f9d334d26d01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/deadband/releases/download/v0.7.0/deadband-0.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cc956a93bce6fe37807304ff00ccba81c701b9df2af9182f462e4d85dc4c5389"
+      url "https://github.com/crumbkit/deadband/releases/download/v0.7.1/deadband-0.7.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bb8f91c5042f8e360bb689b6973e9492b93be1deaf1dead69b9bd74df71e7fb8"
     end
     on_intel do
-      url "https://github.com/crumbkit/deadband/releases/download/v0.7.0/deadband-0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "05cf1d003a70b17d4ef7b926bca1ee90e62abb7d7641dec7c50ffa0e1f74862c"
+      url "https://github.com/crumbkit/deadband/releases/download/v0.7.1/deadband-0.7.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "57f1b37767a8aaedef9c87b3e4e4291e84c2edc9b078c2bdbc57cfc5a5095f9e"
     end
   end
 
