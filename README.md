@@ -28,7 +28,7 @@ name: `brew install crumbkit/tap/board`.
 | `starmap` | [crumbkit/starmap](https://github.com/crumbkit/starmap) |
 
 Binaries are built for macOS on Apple silicon and for Linux on arm64 and
-x86_64. `board` is also built for macOS on Intel.
+x86_64.
 
 Run deadband's daemon as a login service with:
 
