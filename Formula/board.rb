@@ -3,26 +3,26 @@
 class Board < Formula
   desc "Keeps your coding agents' decisions in git and says when their links break"
   homepage "https://github.com/crumbkit/board"
-  version "0.8.0"
+  version "0.9.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "gitleaks"
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.8.0/board-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3d4a91116ef3e1391b000e7f4a046e0eb953e105a721833b4f89c1c3cd0ec2d4"
+      url "https://github.com/crumbkit/board/releases/download/v0.9.0/board-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d69e62d2bd41558ac4451ccd542df1494f09a9a91a92c8e2ddd0e37b38d52aa3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/board/releases/download/v0.8.0/board-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b4a27b274c2283589fe6b144495f617ddc00e58ec0cfe4bb99fa0ecc709fbe36"
+      url "https://github.com/crumbkit/board/releases/download/v0.9.0/board-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6893cdcaa480d0d8d3cb9f528efdf08c53dfb8cb01c6179c5bbf788830e16ac3"
     end
     on_intel do
-      url "https://github.com/crumbkit/board/releases/download/v0.8.0/board-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "bba6bdb615591ecd47793a9965bc0fd1e9e5070c0f70a61631897a6f13aaaa84"
+      url "https://github.com/crumbkit/board/releases/download/v0.9.0/board-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cae6b4d2ef83d8a734d1f3e5eec004faa4462d31cbcfa41e5659e9422a7f1c1f"
     end
   end
 
