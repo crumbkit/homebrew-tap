@@ -3,24 +3,24 @@
 class Mxv < Formula
   desc "Multi-repository task workspaces"
   homepage "https://github.com/crumbkit/multiverse"
-  version "0.33.0"
+  version "0.35.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/crumbkit/multiverse/releases/download/v0.33.0/mxv-0.33.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7bf3117835710bd0f40992ab2b5dbd78c81f1ade21f2bb652c870e8279dc624d"
+      url "https://github.com/crumbkit/multiverse/releases/download/v0.35.0/mxv-0.35.0-aarch64-apple-darwin.tar.gz"
+      sha256 "13a948f489e145fb282c817833e79c06dfb8b722b022c1677f0cf43dfcb97c35"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crumbkit/multiverse/releases/download/v0.33.0/mxv-0.33.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d897abfb0d6c96bfa519761fe8cf1a09e2f0f2fcf26f4ae31d2fe1ff5b39c8b3"
+      url "https://github.com/crumbkit/multiverse/releases/download/v0.35.0/mxv-0.35.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2a51b229e7eb97ff2ce260819050754038f589518770fa7e7a65278478238947"
     end
     on_intel do
-      url "https://github.com/crumbkit/multiverse/releases/download/v0.33.0/mxv-0.33.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c898512433211d335c32fe9e11d496dc256f1963bf7b99751cd610d7aefd58de"
+      url "https://github.com/crumbkit/multiverse/releases/download/v0.35.0/mxv-0.35.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d7fd420d9b18168a0f85caf308943a9eaa19c71e2cd04987d00f01cbc2bdca65"
     end
   end
 
